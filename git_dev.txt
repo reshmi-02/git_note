@@ -1,0 +1,122 @@
+Git
+------
+Project(Project Name)
+-------
+src/main/java-----> Developers workspace
+
+src/main/resources ---->config files, feature files for developers
+
+src/test/java ----->Testers source code or testers workspace
+
+src/test/resources ----> config files , feature files for testers
+
+GIT
+----
+Global Information Trace
+Source Code management tool or version control tool (Distributed version control system)
+that helps track and manage code changes. 
+It's the most widely used version control system in the world. 
+
+github
+----------
+GitHub is a website that allows developers to store, share, and collaborate on code. 
+It uses Git, an open-source version control system, to track changes to code. 
+You can store your code in a repository(folder or project) on GitHub.
+You can invite others to review your code and make suggestions.
+You can collaborate on a project without worrying that your changes will impact others' work.
+You can track and manage changes to your code over time.
+
+
+GIT vs GITHUB
+-------------
+
+Github---> remote repository
+
+GIT---> LOCAL (gitbash)
+
+
+Installation:
+-------------
+
+Download Git 2.1 ---->link(https://git-scm.com/download/win)--->Standalone Installer --->64-bit Git for Windows Setup--- next --> install
+
+
+GIT ARCHITECTURE:
+---------------- git add                 git commit                git push
+Working directory--------->statging area--------------> Local repo-------------------Remote repo(Github)
+
+
+Company -----> git ---> github(Centralized) ---> We have to get the code from remote repo using clone command
+
+
+1.Getting the code from remote repo to local
+----------------------------------------------
+
+Get the url from remote repo    ex:https://github.com/Hepzi321/9Am-batch.git
+
+Craete a folder in your system---> Right click on the folder --->git bash here---> git  clone  <remote repo url>
+
+Import to your eclipse:
+-----------------------
+File---> Import---> maven --> exixsting maven project---> select the root directory of your project and click ok--->
+Now you can see the project in your system
+
+
+(or)
+
+File --> import  --> git  --> project from git with smart import  --> clone uri --> select the project from from remote 
+repository and paste it in int uri (ex:https://github.com/reshmi-02/selenium7pm) --> next --> next --> finish 
+=======================================================================================
+2. Push the code from local to remote:
+---------------------------------------
+
+git   init-----> IF the git is not present in your folder give this command by checking the git status
+
+git   add    .   
+
+git   commit   -m   "Message"  
+  
+git   remote   add   origin   <remote repo URL>
+
+git  push   origin    <branchname>
+
+
+
+3.Get only the changes from remote repo to local
+-----------------------------------------------------------
+git  pull  origin  <branchname>
+
+Ex.git pull origin master
+
+It will fetch only the changed mage in remote repo to your local repo
+
+
+4.add only the changes from local repo to remote
+----------------------------------------------------------------------
+git  add .
+
+git commit -m "commit msg"
+
+git push origin <branch name>
+
+=============================================================
+Branching
+----------
+When we made some changes in our code, we have to cut separate branch and push the changes via the created
+ branch
+
+STEPS:
+-----
+
+git  branch  <branchname>  (use d to create a branch ) 
+
+git branch ( used to check the branch list)
+
+git  checkout  <branchname> ( used to switch one branch to another branch )
+
+git add.
+
+git commit -m "Meg you want to add"
+
+git push origin <branchname>
+================================================================================
